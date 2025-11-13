@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>My Busy Day Schedule</title>
+  <style>
+    /* Style the entire table */
+    table {
+      width: 70%;
+      border-collapse: collapse;
+      margin: 30px auto;
+      font-family: Arial, sans-serif;
+      background-color: #f9f9f9;
+      box-shadow: 0 0 10px rgba(0,0,0,0.2);
+    }
+
+    /* Style all table cells */
+    td, th {
+      border: 1px solid #ccc;
+      padding: 10px 15px;
+      text-align: left;
+    }
+
+    /* Style table headers */
+    th {
+      background-color: #0078d7;
+      color: white;
+      font-size: 1.1em;
+    }
+
+    /* Style a specific row using an id */
+    #morning-routine {
+      background-color: #fff8dc;
+    }
+
+    /* Style a specific column using a class */
+    .time {
+      width: 120px;
+      font-weight: bold;
+      color: #0078d7;
+    }
+
+    /* Add hover effect to rows */
+    tr:hover {
+      background-color: #e6f7ff;
+    }
+  </style>
+</head>
+<body>
+
+  <h1 style="text-align:center;">My Busy Day Schedule</h1>
+
+  <table>
+    <tr>
+      <th>Time</th>
+      <th>Activity</th>
+    </tr>
+    <tr id="morning-routine">
+      <td class="time">7:00 AM</td>
+      <td>Wake up and shower</td>
+    </tr>
+    <tr>
+      <td class="time">7:30 AM</td>
+      <td>Eat breakfast</td>
+    </tr>
+    <tr>
+      <td class="time">8:00 AM</td>
+      <td>Drive to school</td>
+    </tr>
+    <tr>
+      <td class="time">9:00 AM</td>
+      <td>Math class</td>
+    </tr>
+    <tr>
+      <td class="time">11:00 AM</td>
+      <td>Science lab</td>
+    </tr>
+    <tr>
+      <td class="time">12:30 PM</td>
+      <td>Lunch with friends</td>
+    </tr>
+    <tr>
+      <td class="time">2:00 PM</td>
+      <td>Finish homework</td>
+    </tr>
+    <tr>
+      <td class="time">4:00 PM</td>
+      <td>Go to the gym</td>
+    </tr>
+    <tr>
+      <td class="time">6:30 PM</td>
+      <td>Dinner with family</td>
+    </tr>
+    <tr>
+      <td class="time">8:00 PM</td>
+      <td>Relax and watch a movie</td>
+    </tr>
+  </table>
+
+</body>
+</html>
